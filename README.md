@@ -35,7 +35,7 @@ Season Status: 2026 in progress
 **Drivers' Leader:** Andrea Kimi Antonelli - 402.0 pts (9 wins)
 **Constructors' Leader:** Mercedes - 666.0 pts (12 wins)
 
-📊 21 races completed | 2 remaining | Last updated: Nov 27, 2026 17:14 UTC
+📊 21 races completed | 2 remaining | Last updated: Nov 28, 2026 15:57 UTC
 
 ## 🏆 Championship Battle
 
