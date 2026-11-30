@@ -29,57 +29,57 @@ This repository tracks the current F1 season with comprehensive data including d
 <!-- F1_AUTO_START -->
 Season Status: 2026 in progress
 
-**Last Race:** Las Vegas Grand Prix (Round 21) - Las Vegas Strip Street Circuit, USA (Nov 22)
-**Next Race:** Qatar Grand Prix (Round 22) - Lusail International Circuit, Qatar (Nov 29)
+**Last Race:** Qatar Grand Prix (Round 22) - Lusail International Circuit, Qatar (Nov 29)
+**Next Race:** Abu Dhabi Grand Prix (Round 23) - Yas Marina Circuit, UAE (Dec 6)
 
-**Drivers' Leader:** Andrea Kimi Antonelli - 402.0 pts (9 wins)
-**Constructors' Leader:** Mercedes - 666.0 pts (12 wins)
+**Drivers' Leader:** Andrea Kimi Antonelli - 427.0 pts (10 wins)
+**Constructors' Leader:** Mercedes - 709.0 pts (13 wins)
 
-📊 21 races completed | 2 remaining | Last updated: Nov 29, 2026 16:00 UTC
+📊 22 races completed | 1 remaining | Last updated: Nov 30, 2026 19:57 UTC
 
 ## 🏆 Championship Battle
 
 | Driver | Team | Points | Gap to Leader |
 | --- | --- | ---: | --- |
-| 🥇 Andrea Kimi Antonelli | Mercedes | 402 | — |
-| 🥈 Max Verstappen | Red Bull | 304 | -98 pts |
-| 🥉 Lewis Hamilton | Ferrari | 267 | -135 pts |
-| 4 George Russell | Mercedes | 264 | -138 pts |
-| 5 Lando Norris | McLaren | 264 | -138 pts |
+| 🥇 Andrea Kimi Antonelli | Mercedes | 427 | — |
+| 🥈 Max Verstappen | Red Bull | 316 | -111 pts |
+| 🥉 George Russell | Mercedes | 282 | -145 pts |
+| 4 Lewis Hamilton | Ferrari | 275 | -152 pts |
+| 5 Lando Norris | McLaren | 274 | -153 pts |
 
-## 🏁 Last Race: Las Vegas Grand Prix (Round 21)
+## 🏁 Last Race: Qatar Grand Prix (Round 22)
 
 | Pos | Driver | Team | Time/Status | Points |
 | --- | --- | --- | --- | ---: |
-| 🥇 | Max Verstappen | Red Bull | 1:27:39.624 | 25 |
-| 🥈 | Lando Norris | McLaren | +0.639 | 18 |
-| 🥉 | Oscar Piastri | McLaren | +1.529 | 15 |
-| 4 | Andrea Kimi Antonelli | Mercedes | +2.574 | 12 |
-| 5 | Pierre Gasly | Alpine F1 Team | +2.927 | 10 |
-| 6 | Franco Colapinto | Alpine F1 Team | +7.955 | 8 |
-| 7 | Lewis Hamilton | Ferrari | +12.795 | 6 |
-| 8 | Carlos Sainz | Williams | +12.938 | 4 |
-| 9 | George Russell | Mercedes | +13.192 | 2 |
-| 10 | Charles Leclerc | Ferrari | +17.554 | 1 |
+| 🥇 | Andrea Kimi Antonelli ⚡ | Mercedes | 1:23:58.209 | 25 |
+| 🥈 | George Russell | Mercedes | +31.476 | 18 |
+| 🥉 | Oscar Piastri | McLaren | +33.017 | 15 |
+| 4 | Max Verstappen | Red Bull | +34.254 | 12 |
+| 5 | Lando Norris | McLaren | +39.131 | 10 |
+| 6 | Lewis Hamilton | Ferrari | +57.518 | 8 |
+| 7 | Charles Leclerc | Ferrari | +58.001 | 6 |
+| 8 | Isack Hadjar | Red Bull | +59.323 | 4 |
+| 9 | Liam Lawson | RB F1 Team | +22.479 | 2 |
+| 10 | Gabriel Bortoleto | Audi | +27.015 | 1 |
 
 ## 🏎️ Drivers' Championship — 2026
 
 | Pos | Driver | Team | Points | Wins |
 | ---: | --- | --- | ---: | ---: |
-| 1 | Andrea Kimi Antonelli | Mercedes | 402 | 9 |
-| 2 | Max Verstappen | Red Bull | 304 | 4 |
-| 3 | Lewis Hamilton | Ferrari | 267 | 1 |
-| 4 | George Russell | Mercedes | 264 | 3 |
-| 5 | Lando Norris | McLaren | 264 | 3 |
-| 6 | Charles Leclerc | Ferrari | 250 | 1 |
-| 7 | Oscar Piastri | McLaren | 167 | 0 |
-| 8 | Isack Hadjar | Red Bull | 122 | 0 |
-| 9 | Liam Lawson | RB F1 Team | 89 | 0 |
+| 1 | Andrea Kimi Antonelli | Mercedes | 427 | 10 |
+| 2 | Max Verstappen | Red Bull | 316 | 4 |
+| 3 | George Russell | Mercedes | 282 | 3 |
+| 4 | Lewis Hamilton | Ferrari | 275 | 1 |
+| 5 | Lando Norris | McLaren | 274 | 3 |
+| 6 | Charles Leclerc | Ferrari | 256 | 1 |
+| 7 | Oscar Piastri | McLaren | 182 | 0 |
+| 8 | Isack Hadjar | Red Bull | 126 | 0 |
+| 9 | Liam Lawson | RB F1 Team | 91 | 0 |
 | 10 | Pierre Gasly | Alpine F1 Team | 52 | 0 |
 | 11 | Arvid Lindblad | RB F1 Team | 38 | 0 |
 | 12 | Franco Colapinto | Alpine F1 Team | 35 | 0 |
 | 13 | Oliver Bearman | Haas F1 Team | 23 | 0 |
-| 14 | Gabriel Bortoleto | Audi | 14 | 0 |
+| 14 | Gabriel Bortoleto | Audi | 15 | 0 |
 | 15 | Nico Hülkenberg | Audi | 14 | 0 |
 | 16 | Carlos Sainz | Williams | 11 | 0 |
 | 17 | Esteban Ocon | Haas F1 Team | 7 | 0 |
@@ -96,14 +96,14 @@ Season Status: 2026 in progress
 
 | Pos | Team | Points | Wins |
 | ---: | --- | ---: | ---: |
-| 1 | Mercedes | 666 | 12 |
-| 2 | Ferrari | 517 | 2 |
-| 3 | Red Bull | 440 | 4 |
-| 4 | McLaren | 431 | 3 |
-| 5 | RB F1 Team | 114 | 0 |
+| 1 | Mercedes | 709 | 13 |
+| 2 | Ferrari | 531 | 2 |
+| 3 | Red Bull | 456 | 4 |
+| 4 | McLaren | 456 | 3 |
+| 5 | RB F1 Team | 116 | 0 |
 | 6 | Alpine F1 Team | 87 | 0 |
 | 7 | Haas F1 Team | 31 | 0 |
-| 8 | Audi | 28 | 0 |
+| 8 | Audi | 29 | 0 |
 | 9 | Williams | 16 | 0 |
 | 10 | Aston Martin | 7 | 0 |
 | 11 | Cadillac F1 Team | 0 | 0 |
@@ -133,8 +133,8 @@ Season Status: 2026 in progress
 | 19 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Nov 1 | ✅ Completed |
 | 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | Nov 8 | ✅ Completed |
 | 21 | Las Vegas Grand Prix | Las Vegas Strip Street Circuit | Nov 22 | ✅ Completed |
-| 22 | Qatar Grand Prix | Lusail International Circuit | Nov 29 | 🔜 Next Race |
-| 23 | Abu Dhabi Grand Prix | Yas Marina Circuit | Dec 6 | ⬜ Upcoming |
+| 22 | Qatar Grand Prix | Lusail International Circuit | Nov 29 | ✅ Completed |
+| 23 | Abu Dhabi Grand Prix | Yas Marina Circuit | Dec 6 | 🔜 Next Race |
 
 ---
 > 🤖 Auto-updated by [GitHub Actions](../../actions) using the [Jolpica F1 API](https://github.com/jolpica/jolpica-f1) | [View raw data](data/)
@@ -142,4 +142,4 @@ Season Status: 2026 in progress
 
 
 <!-- F1_LEADER -->
-🏁 Current F1 leader (2026): Andrea Kimi Antonelli - 402 pts, 9 wins
+🏁 Current F1 leader (2026): Andrea Kimi Antonelli - 427 pts, 10 wins
